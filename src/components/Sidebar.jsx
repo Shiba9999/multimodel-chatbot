@@ -390,48 +390,7 @@ export default function Sidebar({ open, onToggle, isMobile }) {
         )}
         
         {/* Conversations Section */}
-        {open && (
-          <Box className="sidebar-block" px={2} pt={1} pb={1}>
-            <Stack direction="row" alignItems="center" spacing={1}>
-              <DescriptionOutlined fontSize="small" color="info" />
-              <Typography fontWeight={600}>Conversations</Typography>
-            </Stack>
-            <Typography variant="caption" color="text.secondary" mt={0.5}>
-              Start fresh or continue where you left off.
-            </Typography>
-            <Stack direction="row" spacing={1} my={1}>
-              <Button variant="contained" color="primary" size="small" startIcon={<Add />} sx={{ fontWeight: 500, textTransform: "none" }}>
-                New Conversation
-              </Button>
-              <Button variant="outlined" color="primary" size="small" startIcon={<HistoryOutlined />} sx={{ fontWeight: 500, textTransform: "none" }}>
-                View History
-              </Button>
-            </Stack>
-            <Box
-              className="list-toggle-row"
-              onClick={() => setRecentOpen(!recentOpen)}
-              role="button"
-              tabIndex={0}
-              sx={{ cursor: "pointer", display: "flex", alignItems: "center", mb: 0.5 }}
-              aria-label="toggle recent"
-              onKeyDown={e => e.key === "Enter" && setRecentOpen(!recentOpen)}
-            >
-              <Typography variant="body2" color="primary">
-                {recentOpen ? "Hide" : "Show"} recent
-              </Typography>
-              {recentOpen ? <ExpandLess /> : <ExpandMore />}
-            </Box>
-            <Collapse in={recentOpen}>
-              <List dense sx={{ pl: 0 }}>
-                {recentConversations.map((c) => (
-                  <ListItem key={c.id} button>
-                    <ListItemText primary={c.title} primaryTypographyProps={{ fontSize: 13 }} />
-                  </ListItem>
-                ))}
-              </List>
-            </Collapse>
-          </Box>
-        )}
+ 
         
         {/* Files & Content */}
         {open && (
