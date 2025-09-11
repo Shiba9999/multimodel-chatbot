@@ -562,3 +562,80 @@
     display:none;
   }
   @media (max-width:768px){ .mobile-menu-btn{ display:block; } }
+/* Chat Interface Enhancements */
+.chat-input {
+  font-family: inherit;
+  line-height: 1.4;
+  padding: 12px;
+}
+
+.message {
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.message.user {
+  background: #e3f2fd;
+  margin-left: auto;
+  margin-right: 0;
+  text-align: right;
+}
+
+.message.bot {
+  background: #f5f5f5;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.message.bot pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+}
+
+/* Files display in hero section */
+.uploaded-files-section {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Chat files info */
+.chat-files-info {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Loading states */
+.input-button:disabled {
+  cursor: not-allowed !important;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .message {
+    max-width: 90%;
+  }
+  
+  .files-grid {
+    flex-direction: column;
+  }
+  
+  .files-tags {
+    justify-content: center;
+  }
+}
