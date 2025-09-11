@@ -82,7 +82,7 @@ export default function Sidebar({ open, onToggle, isMobile }) {
       setApiKey(storedApiKey);
       setIsApiKeyValid(true);
       setValidationStatus('success');
-      setValidationMessage('API key loaded from storage');
+      setValidationMessage('API key loaded ');
     }
   }, []);
 
